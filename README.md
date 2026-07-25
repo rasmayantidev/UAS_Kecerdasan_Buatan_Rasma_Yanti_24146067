@@ -1,0 +1,1 @@
+# UAS_Kecerdasan_Buatan_Rasma_Yanti_24146067
